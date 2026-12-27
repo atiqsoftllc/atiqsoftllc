@@ -12,6 +12,7 @@
 
 <p align="center">
   <b>atIQsoft</b> is the software brand of <b>Atiqsoft LLC</b>, operating in the USA and Pakistan.<br>
+  Founded by <a href="https://www.linkedin.com/in/attiqulehsan"><b>Atiq Ul Ehsan</b></a>, Founder &amp; AI Solutions Architect.<br>
   We design, build, host and operate our own AI and enterprise software — <b>eight atIQ products plus EhsanBooks</b>, all live on <a href="https://atiqsoft.tech/"><b>atiqsoft.tech</b></a>.
 </p>
 
