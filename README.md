@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://atiqsoft.tech/"><img src="https://atiqsoft.tech/github-profile/assets/banner-atiqsoft.svg" width="100%" alt="atIQsoft — Enterprise AI and business software, live on atiqsoft.tech"></a>
+  <a href="https://atiqsoft.tech/"><img src="https://atiqsoft.tech/github-profile/assets/banner-atiqsoft-us-pk.svg" width="100%" alt="atIQsoft — Enterprise AI and business software, live on atiqsoft.tech"></a>
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <b>atIQsoft</b> is the software brand of <b>Atiqsoft LLC</b>, based in Abu Dhabi, UAE.<br>
+  <b>atIQsoft</b> is the software brand of <b>Atiqsoft LLC</b>, operating in the USA and Pakistan.<br>
   We design, build, host and operate our own AI and enterprise software — <b>eight atIQ products plus EhsanBooks</b>, all live on <a href="https://atiqsoft.tech/"><b>atiqsoft.tech</b></a>.
 </p>
 
